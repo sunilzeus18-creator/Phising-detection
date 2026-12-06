@@ -1,0 +1,39 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pytest_tmp/
+*.egg-info/
+
+# Node & frontend
+node_modules/
+frontend/dist/
+dist/
+*.local
+
+# Local databases & large downloaded threat-intel feeds
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/data/raw_datasets/
+backend/artifacts/ml/*.joblib
+backend/artifacts/url_ml/*.joblib
+
+# Leftover scratch / IDE / OS files
+{backend*/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

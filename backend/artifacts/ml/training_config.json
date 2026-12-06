@@ -1,0 +1,11 @@
+{
+  "model_type": "TF-IDF word (1,2) + character (2,5) n-grams with LogisticRegression",
+  "random_seed": 42,
+  "split_strategy": "StratifiedGroupKFold; grouped by template_id; 5/7 train, 1/7 validation, 1/7 test",
+  "class_weight": "balanced",
+  "train_samples": 743,
+  "validation_samples": 127,
+  "test_samples": 130,
+  "vectorizer_fitted_on": "training partition only",
+  "model_version": "phishguard-text-20261204T035724Z"
+}

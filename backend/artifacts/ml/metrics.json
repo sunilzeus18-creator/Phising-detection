@@ -1,0 +1,73 @@
+{
+  "evaluation_set": "held_out_test",
+  "samples": 130,
+  "accuracy": 0.9153846153846154,
+  "precision": 1.0,
+  "recall": 0.8382352941176471,
+  "f1": 0.912,
+  "classification_report": {
+    "HAM": {
+      "precision": 0.8493150684931506,
+      "recall": 1.0,
+      "f1-score": 0.9185185185185185,
+      "support": 62.0
+    },
+    "SPAM": {
+      "precision": 1.0,
+      "recall": 0.8382352941176471,
+      "f1-score": 0.912,
+      "support": 68.0
+    },
+    "accuracy": 0.9153846153846154,
+    "macro avg": {
+      "precision": 0.9246575342465753,
+      "recall": 0.9191176470588236,
+      "f1-score": 0.9152592592592592,
+      "support": 130.0
+    },
+    "weighted avg": {
+      "precision": 0.9281348788198103,
+      "recall": 0.9153846153846154,
+      "f1-score": 0.915108831908832,
+      "support": 130.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      62,
+      0
+    ],
+    [
+      11,
+      57
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "HAM",
+    "SPAM"
+  ],
+  "true_positive": 57,
+  "true_negative": 62,
+  "false_positive": 0,
+  "false_negative": 11,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 0.16176470588235295,
+  "model_version": "phishguard-text-20261204T035724Z",
+  "dataset": {
+    "row_count": 1000,
+    "label_distribution": {
+      "HAM": 500,
+      "SPAM": 500
+    },
+    "language_distribution": {
+      "English": 334,
+      "Tanglish": 333,
+      "Tamil": 333
+    },
+    "duplicate_messages": 0,
+    "path": "C:\\Users\\sunil\\Downloads\\phishguard-completed\\phishguard\\backend\\artifacts\\ml\\messages.csv",
+    "dataset_sha256": "97355681c0c918d5c08fec600596adbe4e3f69b63b6c35972c3cac30b1ba2463",
+    "source": "synthetic_faker"
+  },
+  "note": "Metrics are from a grouped held-out synthetic test set; they are not production performance estimates."
+}

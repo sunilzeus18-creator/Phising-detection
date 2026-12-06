@@ -1,0 +1,32 @@
+{
+  "row_count": 1000,
+  "label_distribution": {
+    "HAM": 500,
+    "SPAM": 500
+  },
+  "language_distribution": {
+    "English": 334,
+    "Tanglish": 333,
+    "Tamil": 333
+  },
+  "duplicate_messages": 0,
+  "seed": 42,
+  "spam_ratio": 0.5,
+  "category_distribution": {
+    "delivery_update": 107,
+    "college_announcement": 104,
+    "business_communication": 104,
+    "payment_confirmation": 98,
+    "otp_harvesting": 71,
+    "fake_bank_kyc": 57,
+    "courier_customs": 87,
+    "legitimate_bank": 87,
+    "fake_job_offer": 82,
+    "upi_scam": 69,
+    "fake_prize": 70,
+    "account_suspension": 64
+  },
+  "source": "synthetic_faker",
+  "dataset_sha256": "97355681c0c918d5c08fec600596adbe4e3f69b63b6c35972c3cac30b1ba2463",
+  "path": "C:\\Users\\sunil\\Downloads\\phishguard-completed\\phishguard\\backend\\artifacts\\ml\\messages.csv"
+}

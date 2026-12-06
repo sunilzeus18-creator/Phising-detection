@@ -1,0 +1,16 @@
+{
+  "row_count": 1000,
+  "label_distribution": {
+    "HAM": 500,
+    "SPAM": 500
+  },
+  "language_distribution": {
+    "English": 334,
+    "Tanglish": 333,
+    "Tamil": 333
+  },
+  "duplicate_messages": 0,
+  "path": "C:\\Users\\sunil\\Downloads\\phishguard-completed\\phishguard\\backend\\artifacts\\ml\\messages.csv",
+  "dataset_sha256": "97355681c0c918d5c08fec600596adbe4e3f69b63b6c35972c3cac30b1ba2463",
+  "source": "synthetic_faker"
+}
