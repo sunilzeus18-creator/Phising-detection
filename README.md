@@ -191,4 +191,4 @@ pytest -q
 python train_model.py generate --size 1000 --seed 42
 python train_model.py train --seed 42
 python train_model.py evaluate
-```
+
