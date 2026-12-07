@@ -1,4 +1,4 @@
-# PhishGuard — Multi-modal phishing screening desk
+# Hook Shield — Multi-modal phishing screening desk
 
 Editorial light-theme React + TypeScript UI and FastAPI service for URL, message/EML, image and QR screening. **This is a security research/triage aid, not proof that a URL or message is safe.** Text inference is available when a model artifact has been trained; the bundled model and evaluation data are synthetic. Rule explanations remain separate from ML attribution, and the combined risk score and confidence are not production-calibrated. Results below the suspicious threshold are marked **UNVERIFIED**, not safe.
 
